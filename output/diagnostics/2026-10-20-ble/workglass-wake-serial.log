@@ -1,0 +1,23 @@
+{"time": 1792491952.522466, "data": "ed 2048x1536, 131498 bytes\nSending 131498 bytes, MTU 247, payload 200\nPhoto queued to BLE in 6590 ms. Check Mac for save result.\n"}
+{"time": 1792492069.6629891, "data": "Sleep requested. Cancelling photo; release D1 to enter deep sleep.\r\n"}
+{"time": 1792492071.512932, "data": "Deep sleep: D1 released; preparing wake pin.\r\n"}
+{"time": 1792492071.513189, "data": "Deep sleep: wake pin ready; stopping camera.\r\n"}
+{"time": 1792492071.513267, "data": "Deep sleep: stopping BLE advertising.\r\n"}
+{"time": 1792492071.5137038, "data": "Deep sleep: disconnecting BLE peer."}
+{"time": 1792492071.513779, "data": "\r\n"}
+{"time": 1792492071.53393, "data": "Deep sleep: stopping NimBLE host.\r\n"}
+{"time": 1792492071.534828, "data": "Deep sleep: NimBLE host stop result=0.\n"}
+{"time": 1792492071.534919, "data": "Deep sleep: deinitializing NimBLE and controller.\r\n"}
+{"time": 1792492071.538843, "data": "Deep sleep: NimBLE deinit result=ESP_OK.\n"}
+{"time": 1792492071.538951, "data": "Manual sleeping. Hold D1 about 2s until LED lights, then release"}
+{"time": 1792492071.5389922, "data": " to wake.\r\nDeep sleep: entering esp_deep_sleep_start now."}
+{"time": 1792492071.539026, "data": "\r\n"}
+{"time": 1792492186.333295, "data": "Camera configured: 2048x1536, JPEG quality 6, flipV=1, mirrorH=0, exposure=-2\n"}
+{"time": 1792492186.5717928, "data": "Idle power: PM unavailable (ESP_ERR_NOT_SUPPORTED); using camera standby + 80MHz CPU.\n"}
+{"time": 1792492186.571977, "data": "WorkGlass ready: short press D1 = photo, hold 2s then release = deep sleep. Idle BLE sta"}
+{"time": 1792492186.572024, "data": "ys connected.\r\n"}
+{"time": 1792492212.0126982, "data": "Photo queued; waiting up to 30s for BLE connection and subscription.\r\n"}
+{"time": 1792492212.369623, "data": "Camera configured: 2048x1536, JPEG quality 6, flipV=1, mirrorH=0, exposure=-2\n"}
+{"time": 1792492213.330511, "data": "Captured 2048x1536, 143761 bytes\n"}
+{"time": 1792492213.332094, "data": "Sending 143761 bytes, MTU 247, payload 200\n"}
+{"time": 1792492219.0926862, "data": "Photo queued to BLE in 7079 ms. Check Mac for save result.\n"}

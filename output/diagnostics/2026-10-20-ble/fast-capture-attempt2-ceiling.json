@@ -1,0 +1,29 @@
+[
+  {
+    "capture": 1,
+    "requested": 1792493730.3600729,
+    "saved_ms": 2765.8,
+    "bytes": 97326,
+    "photo": "2026-10-20T10-55-33-124Z-3a4b62a5-4000-4e75-adcd-a942530a3fa2.jpg",
+    "processed_ms": 3372.8,
+    "scan_status": "not_found"
+  },
+  {
+    "capture": 2,
+    "requested": 1792493734.744119,
+    "saved_ms": 2837.8,
+    "bytes": 97345,
+    "photo": "2026-10-20T10-55-37-580Z-125f1103-e0da-4988-bb17-0c794416bc80.jpg",
+    "processed_ms": 3432.0,
+    "scan_status": "not_found"
+  },
+  {
+    "capture": 3,
+    "requested": 1792493739.1933389,
+    "saved_ms": 2815.8,
+    "bytes": 97533,
+    "photo": "2026-10-20T10-55-42-008Z-43d2f4e9-b0ca-4c68-abd2-b933ab8bc76b.jpg",
+    "processed_ms": 3341.9,
+    "scan_status": "not_found"
+  }
+]

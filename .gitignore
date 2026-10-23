@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.DS_Store
+received/
+sample_photos/
+node_modules/
+.npm-cache/
+extension/config.js
+extension/vendor/

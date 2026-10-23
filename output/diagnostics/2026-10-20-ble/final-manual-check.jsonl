@@ -1,0 +1,30 @@
+{"time": 1792494660.679059, "type": "connection", "connected": true, "connectedAt": 1792494621.46, "updated": 1792494660.499}
+{"time": 1792494697.061357, "type": "connection", "connected": false, "connectedAt": 1792494621.46, "updated": 1792494697.01}
+{"time": 1792494720.165872, "type": "serial", "message": "BLE fast link requests: DLE=0, PHY2M=0"}
+{"time": 1792494720.4645498, "type": "serial", "message": "BLE interval updated: 24 x1.25ms, status=42"}
+{"time": 1792494721.17506, "type": "connection", "connected": true, "connectedAt": 1792494721.133, "updated": 1792494721.133}
+{"time": 1792494728.562913, "type": "serial", "message": "Photo queued; capturing now, then waiting up to 30s for BLE if needed."}
+{"time": 1792494728.875299, "type": "serial", "message": "BLE interval updated: 12 x1.25ms, status=0"}
+{"time": 1792494728.919883, "type": "serial", "message": "Camera configured: 2048x1536, JPEG quality 6, flipV=1, mirrorH=0, exposure=-2"}
+{"time": 1792494729.7008011, "type": "serial", "message": "Captured 2048x1536, 138226 bytes"}
+{"time": 1792494729.700993, "type": "serial", "message": "Capture timing: request_to_frame=1042 ms, ready=1137 ms"}
+{"time": 1792494729.7027671, "type": "serial", "message": "Sending 138226 bytes, MTU 247, payload 242"}
+{"time": 1792494729.7030342, "type": "serial", "message": "BLE link: interval=12 x1.25ms, txPHY=2, rxPHY=2"}
+{"time": 1792494731.987278, "type": "serial", "message": "Transport timing: 2285 ms"}
+{"time": 1792494731.987425, "type": "serial", "message": "Photo queued to BLE in 3424 ms. Check Mac for save result."}
+{"time": 1792494732.0987809, "type": "saved", "ms": 3485.9, "bytes": 138226, "photo": "2026-10-20T11-12-12-043Z-9cef81bf-16ac-4570-8ebf-0ef786f5c873.jpg"}
+{"time": 1792494732.130792, "type": "serial", "message": "BLE interval updated: 24 x1.25ms, status=0"}
+{"time": 1792494732.730134, "type": "processed", "ms": 4121.3, "status": "needs_review"}
+{"time": 1792495227.73767, "type": "connection", "connected": true, "connectedAt": 1792495083.614, "updated": 1792495227.105}
+{"time": 1792495277.098725, "type": "serial", "message": "Photo queued; capturing now, then waiting up to 30s for BLE if needed."}
+{"time": 1792495277.385103, "type": "serial", "message": "BLE interval updated: 12 x1.25ms, status=0"}
+{"time": 1792495277.455723, "type": "serial", "message": "Camera configured: 2048x1536, JPEG quality 6, flipV=1, mirrorH=0, exposure=-2"}
+{"time": 1792495278.2352698, "type": "serial", "message": "Captured 2048x1536, 116717 bytes"}
+{"time": 1792495278.235392, "type": "serial", "message": "Capture timing: request_to_frame=1043 ms, ready=1136 ms"}
+{"time": 1792495278.237154, "type": "serial", "message": "Sending 116717 bytes, MTU 247, payload 242"}
+{"time": 1792495278.238004, "type": "serial", "message": "BLE link: interval=12 x1.25ms, txPHY=2, rxPHY=2"}
+{"time": 1792495280.1787908, "type": "serial", "message": "Transport timing: 1942 ms"}
+{"time": 1792495280.17922, "type": "serial", "message": "Photo queued to BLE in 3080 ms. Check Mac for save result."}
+{"time": 1792495280.2351491, "type": "saved", "ms": 3127.8, "bytes": 116717, "photo": "2026-10-20T11-21-20-225Z-6007836c-dfab-444c-9a08-4a54baeaca07.jpg"}
+{"time": 1792495280.325452, "type": "serial", "message": "BLE interval updated: 24 x1.25ms, status=0"}
+{"time": 1792495281.087548, "type": "processed", "ms": 3960.7, "status": "needs_review"}

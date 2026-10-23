@@ -1,0 +1,22 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>WorkGlass 本机拖放验收</title>
+<style>body{font:16px/1.7 -apple-system,sans-serif;background:#edf1eb;padding:50px;color:#244539}main{max-width:700px;margin:auto}h1{font-size:30px}#drop{min-height:300px;border:2px dashed #7ca589;padding:30px;border-radius:18px;background:white}#drop img{max-width:100%;display:block;margin:20px 0}small{color:#6c7e70}</style>
+<main><small>WORKGLASS · 本机验收页</small><h1>将右侧图片拖到这里</h1><p>此页面验证 Safari 拖放转图片粘贴。不会写入语雀。</p><div id="drop" class="ne-engine" contenteditable="true">等待图片拖入…</div><p id="result" role="status"></p><label for="copy-check">文字与 LaTeX 复制验证</label><textarea id="copy-check" aria-label="文字与 LaTeX 复制验证" style="display:block;width:100%;min-height:140px"></textarea></main>
+<script>
+const token = /*TOKEN*/;
+window.browser = {runtime: {onMessage: {addListener(){}}, async sendMessage(message) {
+  if(message.type === 'style') return {css: await (await fetch('/panel.css')).text()};
+  if(message.type === 'open-ocr-settings') { window.open(`/setup#${token}`, '_blank'); return {ok:true}; }
+  if(message.type === 'display-mode') { const response = await fetch('/v1/display-mode', {method:'POST',headers:{Authorization:`Bearer ${token}`,'Content-Type':'application/json'},body:JSON.stringify({mode:message.mode})}); if(!response.ok) throw new Error(String(response.status)); return response.json(); }
+  const path = message.type === 'slides' ? '/v1/slides' : message.type === 'ocr-retry' ? `/v1/ocr/${encodeURIComponent(message.id)}/retry` : `/v1/image/${encodeURIComponent(message.id)}/${message.variant}`;
+  const response = await fetch(path,{method:message.type === 'ocr-retry' ? 'POST' : 'GET',headers:{Authorization:`Bearer ${token}`,...(message.type === 'ocr-retry' ? {'Content-Type':'application/json'} : {})},...(message.type === 'ocr-retry' ? {body:'{}'} : {})});
+  if(!response.ok) throw new Error(String(response.status));
+  if(message.type === 'slides' || message.type === 'ocr-retry') return response.json();
+  return {image: await new Promise(resolve => {const reader=new FileReader(); response.blob().then(blob=>{reader.onload=()=>resolve(reader.result);reader.readAsDataURL(blob)});})};
+}}};
+const drop = document.querySelector('#drop');
+document.addEventListener('dragstart',event=>{document.querySelector('#result').textContent=`拖动开始：${[...event.dataTransfer.types].join(', ')}；文件 ${event.dataTransfer.files.length}`;});
+drop.addEventListener('dragenter',()=>{document.querySelector('#result').textContent='已进入接收区域';});
+drop.addEventListener('dragover',event=>{event.preventDefault();event.dataTransfer.dropEffect='copy'});
+drop.addEventListener('drop',event=>{event.preventDefault();const files=[...event.dataTransfer.files];document.querySelector('#result').textContent=`收到 ${files.length} 个文件：${files.map(f=>`${f.name} · ${f.type} · ${f.size} 字节`).join('；')}`;for(const file of files){const img=new Image();img.src=URL.createObjectURL(file);drop.append(img)}});
+drop.addEventListener('paste',event=>{event.preventDefault();const files=[...event.clipboardData.files];document.querySelector('#result').textContent=`粘贴通道收到 ${files.length} 个文件：${files.map(f=>`${f.name} · ${f.type} · ${f.size} 字节`).join('；')}`;for(const file of files){const img=new Image();img.src=URL.createObjectURL(file);drop.append(img)}});
+</script><script src="/drop.js"></script><script src="/vendor/katex.min.js"></script><script src="/ocr-text.js"></script><script src="/panel-style.js"></script><script src="/panel-async.js"></script><script src="/panel.js"></script></html>

@@ -1,0 +1,104 @@
+Photo queued; capturing now, then waiting up to 30s for BLE if needed.
+Camera configured: 2048x1536, JPEG quality 6, flipV=1, mirrorH=0, exposure=-2
+Captured 2048x1536, 98233 bytes
+Capture timing: request_to_frame=1045 ms, ready=1135 ms
+Sending 98233 bytes, MTU 247, payload 242
+Transport timing: 3029 ms
+Photo queued to BLE in 4167 ms. Check Mac for save result.
+Photo queued; capturing now, then waiting up to 30s for BLE if needed.
+Camera configured: 2048x1536, JPEG quality 6, flipV=1, mirrorH=0, exposure=-2
+Captured 2048x1536, 97287 bytes
+Capture timing: request_to_frame=1042 ms, ready=1136 ms
+Sending 97287 bytes, MTU 247, payload 242
+Transport timing: 3002 ms
+Photo queued to BLE in 4140 ms. Check Mac for save result.
+Photo queued; capturing now, then waiting up to 30s for BLE if needed.
+Camera configured: 2048x1536, JPEG quality 6, flipV=1, mirrorH=0, exposure=-2
+Captured 2048x1536, 97163 bytes
+Capture timing: request_to_frame=1042 ms, ready=1135 ms
+Sending 97163 bytes, MTU 247, payload 242
+Transport timing: 2915 ms
+Photo queued to BLE in 4053 ms. Check Mac for save result.
+ng camera standby + 80MHz CPU.
+
+Photo queued; capturing now, then waiting up to 30s for BLE if needed.
+Camera configured: 2048x1536, JPEG quality 6, flipV=1, mirrorH=0, exposure=-2
+Captured 2048x1536, 97326 bytes
+Capture timing: request_to_frame=1042 ms, ready=1136 ms
+Sending 97326 bytes, MTU 247, payload 242
+BLE link: interval=12 x1.25ms, txPHY=2, rxPHY=2
+Transport timing: 1535 ms
+Photo queued to BLE in 2673 ms. Check Mac for save result.
+Photo queued; capturing now, then waiting up to 30s for BLE if needed.
+Camera configured: 2048x1536, JPEG quality 6, flipV=1, mirrorH=0, exposure=-2
+Captured 2048x1536, 97345 bytes
+Capture timing: request_to_frame=1045 ms, ready=1135 ms
+Sending 97345 bytes, MTU 247, payload 242
+BLE link: interval=12 x1.25ms, txPHY=2, rxPHY=2
+Transport timing: 1637 ms
+Photo queued to BLE in 2775 ms. Check Mac for save result.
+Photo queued; capturing now, then waiting up to 30s for BLE if needed.
+Camera configured: 2048x1536, JPEG quality 6, flipV=1, mirrorH=0, exposure=-2
+Captured 2048x1536, 97533 bytes
+Capture timing: request_to_frame=1045 ms, ready=1135 ms
+Sending 97533 bytes, MTU 247, payload 242
+BLE link: interval=12 x1.25ms, txPHY=2, rxPHY=2
+Transport timing: 1609 ms
+Photo queued to BLE in 2747 ms. Check Mac for save result.
+Photo queued; capturing now, then waiting up to 30s for BLE if needed.
+Camera configured: 2048x1536, JPEG quality 6, flipV=1, mirrorH=0, exposure=-2
+Captured 2048x1536, 154204 bytes
+Capture timing: request_to_frame=1047 ms, ready=1138 ms
+Sending 154204 bytes, MTU 247, payload 242
+BLE link: interval=24 x1.25ms, txPHY=2, rxPHY=2
+Transport timing: 4799 ms
+Photo queued to BLE in 5940 ms. Check Mac for save result.
+Photo queued; capturing now, then waiting up to 30s for BLE if needed.
+Camera configured: 2048x1536, JPEG quality 6, flipV=1, mirrorH=0, exposure=-2
+Captured 2048x1536, 115831 bytes
+Capture timing: request_to_frame=1047 ms, ready=1136 ms
+Sending 115831 bytes, MTU 247, payload 242
+BLE link: interval=24 x1.25ms, txPHY=2, rxPHY=2
+Transport timing: 3688 ms
+Photo queued to BLE in 4827 ms. Check Mac for save result.
+Photo queued; capturing now, then waiting up to 30s for BLE if needed.
+Camera configured: 2048x1536, JPEG quality 6, flipV=1, mirrorH=0, exposure=-2
+Captured 2048x1536, 137219 bytes
+Capture timing: request_to_frame=1044 ms, ready=1137 ms
+Sending 137219 bytes, MTU 247, payload 242
+BLE link: interval=24 x1.25ms, txPHY=2, rxPHY=2
+Transport timing: 4143 ms
+Photo queued to BLE in 5283 ms. Check Mac for save result.
+Photo queued; capturing now, then waiting up to 30s for BLE if needed.
+BLE interval updated: 24 x1.25ms, status=59
+Camera configured: 2048x1536, JPEG quality 6, flipV=1, mirrorH=0, exposure=-2
+BLE interval updated: 12 x1.25ms, status=0
+Captured 2048x1536, 100221 bytes
+Capture timing: request_to_frame=1045 ms, ready=1136 ms
+Sending 100221 bytes, MTU 247, payload 242
+BLE link: interval=12 x1.25ms, txPHY=2, rxPHY=2
+Transport timing: 1775 ms
+Photo queued to BLE in 2914 ms. Check Mac for save result.
+BLE interval updated: 24 x1.25ms, status=0
+Photo queued; capturing now, then waiting up to 30s for BLE if needed.
+BLE interval updated: 24 x1.25ms, status=59
+BLE interval updated: 12 x1.25ms, status=0
+Camera configured: 2048x1536, JPEG quality 6, flipV=1, mirrorH=0, exposure=-2
+Captured 2048x1536, 99655 bytes
+Capture timing: request_to_frame=1050 ms, ready=1137 ms
+Sending 99655 bytes, MTU 247, payload 242
+BLE link: interval=12 x1.25ms, txPHY=2, rxPHY=2
+Transport timing: 1800 ms
+Photo queued to BLE in 2939 ms. Check Mac for save result.
+BLE interval updated: 24 x1.25ms, status=0
+Photo queued; capturing now, then waiting up to 30s for BLE if needed.
+BLE interval updated: 24 x1.25ms, status=59
+BLE interval updated: 12 x1.25ms, status=0
+Camera configured: 2048x1536, JPEG quality 6, flipV=1, mirrorH=0, exposure=-2
+Captured 2048x1536, 99741 bytes
+Capture timing: request_to_frame=1050 ms, ready=1136 ms
+Sending 99741 bytes, MTU 247, payload 242
+BLE link: interval=12 x1.25ms, txPHY=2, rxPHY=2
+Transport timing: 1633 ms
+Photo queued to BLE in 2772 ms. Check Mac for save result.
+BLE interval updated: 24 x1.25ms, status=0

@@ -1,0 +1,20 @@
+2026-10-20 12:19:38 +0800 Sleep               	Entering Sleep state due to 'Idle Sleep':TCPKeepAlive=active Using Batt (Charge:42%) 41 secs   
+2026-10-20 12:20:19 +0800 Wake                	Wake from Deep Idle [CDNVA] : due to MTP.DOCK.CHANNELS.AP0.IRQ RTP.multi-touch/HID Activity Using BATT (Charge:42%) 136 secs  
+2026-10-20 12:22:35 +0800 Sleep               	Entering Sleep state due to 'Idle Sleep':TCPKeepAlive=active Using Batt (Charge:41%) 480 secs  
+2026-10-20 12:30:35 +0800 Wake                	Wake from Deep Idle [CDNVA] : due to MTP.DOCK.CHANNELS.AP0.IRQ RTP.multi-touch/HID Activity Using BATT (Charge:41%)           
+2026-10-20 16:15:06 +0800 Sleep               	Entering Sleep state due to 'Idle Sleep':TCPKeepAlive=active Using Batt (Charge:33%) 561 secs  
+2026-10-20 16:24:27 +0800 Wake                	Wake from Deep Idle [CDNVA] : due to MTP.DOCK.CHANNELS.AP0.IRQ RTP.multi-touch/HID Activity Using BATT (Charge:33%) 3090 secs 
+2026-10-20 17:15:57 +0800 Sleep               	Entering Sleep state due to 'Idle Sleep':TCPKeepAlive=active Using Batt (Charge:25%) 437 secs  
+2026-10-20 17:23:14 +0800 DarkWake            	DarkWake from Deep Idle [CDNP] : due to NUB.SPMI0.SW3 nub-spmi0.0x02 rtc/Maintenance Using BATT (Charge:25%) 15 secs   
+2026-10-20 17:23:29 +0800 Sleep               	Entering Sleep state due to 'Maintenance Sleep':TCPKeepAlive=active Using Batt (Charge:25%) 368 secs  
+2026-10-20 17:29:37 +0800 Wake                	Wake from Deep Idle [CDNVA] : due to MTP.DOCK.CHANNELS.AP0.IRQ RTP.multi-touch/HID Activity Using BATT (Charge:25%) 171 secs  
+2026-10-20 17:32:28 +0800 Sleep               	Entering Sleep state due to 'Idle Sleep':TCPKeepAlive=active Using Batt (Charge:24%) 597 secs  
+2026-10-20 17:42:25 +0800 Wake                	Wake from Deep Idle [CDNVA] : due to MTP.DOCK.CHANNELS.AP0.IRQ RTP.multi-touch/HID Activity Using BATT (Charge:24%) 389 secs  
+2026-10-20 17:48:54 +0800 Sleep               	Entering Sleep state due to 'Idle Sleep':TCPKeepAlive=active Using Batt (Charge:23%) 1035 secs 
+2026-10-20 18:06:09 +0800 DarkWake            	DarkWake from Deep Idle [CDNP] : due to NUB.SPMI0.SW3 nub-spmi0.0x02 rtc/SleepService Using BATT (Charge:23%) 2 secs    
+2026-10-20 18:06:11 +0800 Sleep               	Entering Sleep state due to 'Sleep Service Back to Sleep':TCPKeepAlive=active Using Batt (Charge:23%) 108 secs  
+2026-10-20 18:07:59 +0800 Wake                	Wake from Deep Idle [CDNVA] : due to MTP.DOCK.CHANNELS.AP0.IRQ RTP.multi-touch/HID Activity Using BATT (Charge:23%) 333 secs  
+2026-10-20 18:13:32 +0800 Sleep               	Entering Sleep state due to 'Idle Sleep':TCPKeepAlive=active Using Batt (Charge:21%) 15 secs   
+2026-10-20 18:13:47 +0800 Wake                	Wake from Deep Idle [CDNVA] : due to MTP.DOCK.CHANNELS.AP0.IRQ RTP.multi-touch/HID Activity Using BATT (Charge:21%)           
+2026-10-20 18:36:10 +0800 Sleep               	Entering Sleep state due to 'Software Sleep pid=390':TCPKeepAlive=active Using AC (Charge:28%) 11 secs   
+2026-10-20 18:36:21 +0800 Wake                	Wake from Deep Idle [CDNVA] : due to MTP.DOCK.CHANNELS.AP0.IRQ RTP.multi-touch/HID Activity Using AC (Charge:28%)           

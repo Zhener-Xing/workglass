@@ -1,0 +1,152 @@
+{"time": 1792491949.526988, "pid": 12930, "stage": "started"}
+{"time": 1792491949.5368671, "pid": 12930, "stage": "status", "session": 0, "message": "\u6b63\u5728\u626b\u63cf WorkGlass\uff0c\u8bf7\u786e\u8ba4\u677f\u5b50\u5df2\u8fd0\u884c\u65b0\u56fa\u4ef6\u2026\u2026"}
+{"time": 1792491955.8901389, "pid": 12930, "stage": "status", "session": 0, "message": "\u6b63\u5728\u8fde\u63a5 WorkGlass (DCE8FEFE-8CA2-E9CA-DF1C-E9E8634E9047)"}
+{"time": 1792491957.0763671, "pid": 12930, "stage": "subscribed", "session": 1, "address": "DCE8FEFE-8CA2-E9CA-DF1C-E9E8634E9047", "handle": 15, "notifying": true, "delegate_matches": true}
+{"time": 1792491957.0767481, "pid": 12930, "stage": "connection", "session": 1, "connected": true}
+{"time": 1792491957.077069, "pid": 12930, "stage": "status", "session": 1, "message": "\u5df2\u8fde\u63a5\u5e76\u8ba2\u9605\u7167\u7247\u3002\u73b0\u5728\u77ed\u6309\u677f\u5b50 B \u6309\u94ae\u62cd\u7167\uff1bCtrl+C \u505c\u6b62\u63a5\u6536\u3002"}
+{"time": 1792491957.077357, "pid": 12930, "stage": "health", "session": 1, "connected": true, "notifying": true, "callbacks": 0, "forwarded": 0, "delegate_matches": true}
+{"time": 1792491962.077975, "pid": 12930, "stage": "health", "session": 1, "connected": true, "notifying": true, "callbacks": 0, "forwarded": 0, "delegate_matches": true}
+{"time": 1792491967.0797079, "pid": 12930, "stage": "health", "session": 1, "connected": true, "notifying": true, "callbacks": 0, "forwarded": 0, "delegate_matches": true}
+{"time": 1792491972.08163, "pid": 12930, "stage": "health", "session": 1, "connected": true, "notifying": true, "callbacks": 0, "forwarded": 0, "delegate_matches": true}
+{"time": 1792491977.083267, "pid": 12930, "stage": "health", "session": 1, "connected": true, "notifying": true, "callbacks": 0, "forwarded": 0, "delegate_matches": true}
+{"time": 1792491982.085097, "pid": 12930, "stage": "health", "session": 1, "connected": true, "notifying": true, "callbacks": 0, "forwarded": 0, "delegate_matches": true}
+{"time": 1792491987.0863822, "pid": 12930, "stage": "health", "session": 1, "connected": true, "notifying": true, "callbacks": 0, "forwarded": 0, "delegate_matches": true}
+{"time": 1792491992.08834, "pid": 12930, "stage": "health", "session": 1, "connected": true, "notifying": true, "callbacks": 0, "forwarded": 0, "delegate_matches": true}
+{"time": 1792491997.08928, "pid": 12930, "stage": "health", "session": 1, "connected": true, "notifying": true, "callbacks": 0, "forwarded": 0, "delegate_matches": true}
+{"time": 1792492002.090431, "pid": 12930, "stage": "health", "session": 1, "connected": true, "notifying": true, "callbacks": 0, "forwarded": 0, "delegate_matches": true}
+{"time": 1792492007.092269, "pid": 12930, "stage": "health", "session": 1, "connected": true, "notifying": true, "callbacks": 0, "forwarded": 0, "delegate_matches": true}
+{"time": 1792492012.0940192, "pid": 12930, "stage": "health", "session": 1, "connected": true, "notifying": true, "callbacks": 0, "forwarded": 0, "delegate_matches": true}
+{"time": 1792492017.096062, "pid": 12930, "stage": "health", "session": 1, "connected": true, "notifying": true, "callbacks": 0, "forwarded": 0, "delegate_matches": true}
+{"time": 1792492022.0977752, "pid": 12930, "stage": "health", "session": 1, "connected": true, "notifying": true, "callbacks": 0, "forwarded": 0, "delegate_matches": true}
+{"time": 1792492027.099502, "pid": 12930, "stage": "health", "session": 1, "connected": true, "notifying": true, "callbacks": 0, "forwarded": 0, "delegate_matches": true}
+{"time": 1792492032.10116, "pid": 12930, "stage": "health", "session": 1, "connected": true, "notifying": true, "callbacks": 0, "forwarded": 0, "delegate_matches": true}
+{"time": 1792492037.1029608, "pid": 12930, "stage": "health", "session": 1, "connected": true, "notifying": true, "callbacks": 0, "forwarded": 0, "delegate_matches": true}
+{"time": 1792492042.104921, "pid": 12930, "stage": "health", "session": 1, "connected": true, "notifying": true, "callbacks": 0, "forwarded": 0, "delegate_matches": true}
+{"time": 1792492047.105967, "pid": 12930, "stage": "health", "session": 1, "connected": true, "notifying": true, "callbacks": 0, "forwarded": 0, "delegate_matches": true}
+{"time": 1792492052.1080709, "pid": 12930, "stage": "health", "session": 1, "connected": true, "notifying": true, "callbacks": 0, "forwarded": 0, "delegate_matches": true}
+{"time": 1792492057.1098628, "pid": 12930, "stage": "health", "session": 1, "connected": true, "notifying": true, "callbacks": 0, "forwarded": 0, "delegate_matches": true}
+{"time": 1792492062.1107252, "pid": 12930, "stage": "health", "session": 1, "connected": true, "notifying": true, "callbacks": 0, "forwarded": 0, "delegate_matches": true}
+{"time": 1792492067.112224, "pid": 12930, "stage": "health", "session": 1, "connected": true, "notifying": true, "callbacks": 0, "forwarded": 0, "delegate_matches": true}
+{"time": 1792492071.5330718, "pid": 12930, "stage": "reset", "session": 1, "message": "\u84dd\u7259\u5df2\u65ad\u5f00\uff0c\u91cd\u65b0\u8fde\u63a5"}
+{"time": 1792492073.534765, "pid": 12930, "stage": "status", "session": 1, "message": "\u6b63\u5728\u626b\u63cf WorkGlass\uff0c\u8bf7\u786e\u8ba4\u677f\u5b50\u5df2\u8fd0\u884c\u65b0\u56fa\u4ef6\u2026\u2026"}
+{"time": 1792492079.608489, "pid": 12930, "stage": "status", "session": 1, "message": "\u672a\u627e\u5230\u677f\u5b50\uff0c\u7a0d\u540e\u91cd\u8bd5\u3002"}
+{"time": 1792492081.609737, "pid": 12930, "stage": "status", "session": 1, "message": "\u6b63\u5728\u626b\u63cf WorkGlass\uff0c\u8bf7\u786e\u8ba4\u677f\u5b50\u5df2\u8fd0\u884c\u65b0\u56fa\u4ef6\u2026\u2026"}
+{"time": 1792492087.691521, "pid": 12930, "stage": "status", "session": 1, "message": "\u672a\u627e\u5230\u677f\u5b50\uff0c\u7a0d\u540e\u91cd\u8bd5\u3002"}
+{"time": 1792492089.6932049, "pid": 12930, "stage": "status", "session": 1, "message": "\u6b63\u5728\u626b\u63cf WorkGlass\uff0c\u8bf7\u786e\u8ba4\u677f\u5b50\u5df2\u8fd0\u884c\u65b0\u56fa\u4ef6\u2026\u2026"}
+{"time": 1792492095.7878451, "pid": 12930, "stage": "status", "session": 1, "message": "\u672a\u627e\u5230\u677f\u5b50\uff0c\u7a0d\u540e\u91cd\u8bd5\u3002"}
+{"time": 1792492097.789361, "pid": 12930, "stage": "status", "session": 1, "message": "\u6b63\u5728\u626b\u63cf WorkGlass\uff0c\u8bf7\u786e\u8ba4\u677f\u5b50\u5df2\u8fd0\u884c\u65b0\u56fa\u4ef6\u2026\u2026"}
+{"time": 1792492103.8802292, "pid": 12930, "stage": "status", "session": 1, "message": "\u672a\u627e\u5230\u677f\u5b50\uff0c\u7a0d\u540e\u91cd\u8bd5\u3002"}
+{"time": 1792492105.8817961, "pid": 12930, "stage": "status", "session": 1, "message": "\u6b63\u5728\u626b\u63cf WorkGlass\uff0c\u8bf7\u786e\u8ba4\u677f\u5b50\u5df2\u8fd0\u884c\u65b0\u56fa\u4ef6\u2026\u2026"}
+{"time": 1792492111.955196, "pid": 12930, "stage": "status", "session": 1, "message": "\u672a\u627e\u5230\u677f\u5b50\uff0c\u7a0d\u540e\u91cd\u8bd5\u3002"}
+{"time": 1792492113.9570339, "pid": 12930, "stage": "status", "session": 1, "message": "\u6b63\u5728\u626b\u63cf WorkGlass\uff0c\u8bf7\u786e\u8ba4\u677f\u5b50\u5df2\u8fd0\u884c\u65b0\u56fa\u4ef6\u2026\u2026"}
+{"time": 1792492120.0628018, "pid": 12930, "stage": "status", "session": 1, "message": "\u672a\u627e\u5230\u677f\u5b50\uff0c\u7a0d\u540e\u91cd\u8bd5\u3002"}
+{"time": 1792492122.064529, "pid": 12930, "stage": "status", "session": 1, "message": "\u6b63\u5728\u626b\u63cf WorkGlass\uff0c\u8bf7\u786e\u8ba4\u677f\u5b50\u5df2\u8fd0\u884c\u65b0\u56fa\u4ef6\u2026\u2026"}
+{"time": 1792492128.1483781, "pid": 12930, "stage": "status", "session": 1, "message": "\u672a\u627e\u5230\u677f\u5b50\uff0c\u7a0d\u540e\u91cd\u8bd5\u3002"}
+{"time": 1792492130.1501791, "pid": 12930, "stage": "status", "session": 1, "message": "\u6b63\u5728\u626b\u63cf WorkGlass\uff0c\u8bf7\u786e\u8ba4\u677f\u5b50\u5df2\u8fd0\u884c\u65b0\u56fa\u4ef6\u2026\u2026"}
+{"time": 1792492136.240009, "pid": 12930, "stage": "status", "session": 1, "message": "\u672a\u627e\u5230\u677f\u5b50\uff0c\u7a0d\u540e\u91cd\u8bd5\u3002"}
+{"time": 1792492138.241706, "pid": 12930, "stage": "status", "session": 1, "message": "\u6b63\u5728\u626b\u63cf WorkGlass\uff0c\u8bf7\u786e\u8ba4\u677f\u5b50\u5df2\u8fd0\u884c\u65b0\u56fa\u4ef6\u2026\u2026"}
+{"time": 1792492144.322736, "pid": 12930, "stage": "status", "session": 1, "message": "\u672a\u627e\u5230\u677f\u5b50\uff0c\u7a0d\u540e\u91cd\u8bd5\u3002"}
+{"time": 1792492146.324806, "pid": 12930, "stage": "status", "session": 1, "message": "\u6b63\u5728\u626b\u63cf WorkGlass\uff0c\u8bf7\u786e\u8ba4\u677f\u5b50\u5df2\u8fd0\u884c\u65b0\u56fa\u4ef6\u2026\u2026"}
+{"time": 1792492152.415463, "pid": 12930, "stage": "status", "session": 1, "message": "\u672a\u627e\u5230\u677f\u5b50\uff0c\u7a0d\u540e\u91cd\u8bd5\u3002"}
+{"time": 1792492154.417086, "pid": 12930, "stage": "status", "session": 1, "message": "\u6b63\u5728\u626b\u63cf WorkGlass\uff0c\u8bf7\u786e\u8ba4\u677f\u5b50\u5df2\u8fd0\u884c\u65b0\u56fa\u4ef6\u2026\u2026"}
+{"time": 1792492160.509608, "pid": 12930, "stage": "status", "session": 1, "message": "\u672a\u627e\u5230\u677f\u5b50\uff0c\u7a0d\u540e\u91cd\u8bd5\u3002"}
+{"time": 1792492162.511421, "pid": 12930, "stage": "status", "session": 1, "message": "\u6b63\u5728\u626b\u63cf WorkGlass\uff0c\u8bf7\u786e\u8ba4\u677f\u5b50\u5df2\u8fd0\u884c\u65b0\u56fa\u4ef6\u2026\u2026"}
+{"time": 1792492168.603193, "pid": 12930, "stage": "status", "session": 1, "message": "\u672a\u627e\u5230\u677f\u5b50\uff0c\u7a0d\u540e\u91cd\u8bd5\u3002"}
+{"time": 1792492170.60516, "pid": 12930, "stage": "status", "session": 1, "message": "\u6b63\u5728\u626b\u63cf WorkGlass\uff0c\u8bf7\u786e\u8ba4\u677f\u5b50\u5df2\u8fd0\u884c\u65b0\u56fa\u4ef6\u2026\u2026"}
+{"time": 1792492176.695487, "pid": 12930, "stage": "status", "session": 1, "message": "\u672a\u627e\u5230\u677f\u5b50\uff0c\u7a0d\u540e\u91cd\u8bd5\u3002"}
+{"time": 1792492178.697387, "pid": 12930, "stage": "status", "session": 1, "message": "\u6b63\u5728\u626b\u63cf WorkGlass\uff0c\u8bf7\u786e\u8ba4\u677f\u5b50\u5df2\u8fd0\u884c\u65b0\u56fa\u4ef6\u2026\u2026"}
+{"time": 1792492184.792643, "pid": 12930, "stage": "status", "session": 1, "message": "\u672a\u627e\u5230\u677f\u5b50\uff0c\u7a0d\u540e\u91cd\u8bd5\u3002"}
+{"time": 1792492186.794406, "pid": 12930, "stage": "status", "session": 1, "message": "\u6b63\u5728\u626b\u63cf WorkGlass\uff0c\u8bf7\u786e\u8ba4\u677f\u5b50\u5df2\u8fd0\u884c\u65b0\u56fa\u4ef6\u2026\u2026"}
+{"time": 1792492192.8832698, "pid": 12930, "stage": "status", "session": 1, "message": "\u6b63\u5728\u8fde\u63a5 WorkGlass (DCE8FEFE-8CA2-E9CA-DF1C-E9E8634E9047)"}
+{"time": 1792492194.1381912, "pid": 12930, "stage": "subscribed", "session": 2, "address": "DCE8FEFE-8CA2-E9CA-DF1C-E9E8634E9047", "handle": 15, "notifying": true, "delegate_matches": true}
+{"time": 1792492194.138616, "pid": 12930, "stage": "connection", "session": 2, "connected": true}
+{"time": 1792492194.138939, "pid": 12930, "stage": "status", "session": 2, "message": "\u5df2\u8fde\u63a5\u5e76\u8ba2\u9605\u7167\u7247\u3002\u73b0\u5728\u77ed\u6309\u677f\u5b50 B \u6309\u94ae\u62cd\u7167\uff1bCtrl+C \u505c\u6b62\u63a5\u6536\u3002"}
+{"time": 1792492194.1392908, "pid": 12930, "stage": "health", "session": 2, "connected": true, "notifying": true, "callbacks": 0, "forwarded": 0, "delegate_matches": true}
+{"time": 1792492199.140984, "pid": 12930, "stage": "health", "session": 2, "connected": true, "notifying": true, "callbacks": 0, "forwarded": 0, "delegate_matches": true}
+{"time": 1792492204.1429088, "pid": 12930, "stage": "health", "session": 2, "connected": true, "notifying": true, "callbacks": 0, "forwarded": 0, "delegate_matches": true}
+{"time": 1792492209.1438222, "pid": 12930, "stage": "health", "session": 2, "connected": true, "notifying": true, "callbacks": 0, "forwarded": 0, "delegate_matches": true}
+{"time": 1792492213.340801, "pid": 12930, "stage": "callback", "session": 2, "packet_id": 0, "packets": 1, "size": 202, "handle": 15}
+{"time": 1792492213.3414369, "pid": 12930, "stage": "forwarded", "session": 2, "packet_id": 0, "packets": 1}
+{"time": 1792492214.144685, "pid": 12930, "stage": "health", "session": 2, "connected": true, "notifying": true, "callbacks": 99, "forwarded": 99, "delegate_matches": true}
+{"time": 1792492219.1039948, "pid": 12930, "stage": "callback", "session": 2, "packet_id": 65535, "packets": 720, "size": 2, "handle": 15}
+{"time": 1792492219.104987, "pid": 12930, "stage": "forwarded", "session": 2, "packet_id": 65535, "packets": 720}
+{"time": 1792492219.146602, "pid": 12930, "stage": "health", "session": 2, "connected": true, "notifying": true, "callbacks": 720, "forwarded": 720, "delegate_matches": true}
+{"time": 1792492224.148078, "pid": 12930, "stage": "health", "session": 2, "connected": true, "notifying": true, "callbacks": 720, "forwarded": 720, "delegate_matches": true}
+{"time": 1792492229.149645, "pid": 12930, "stage": "health", "session": 2, "connected": true, "notifying": true, "callbacks": 720, "forwarded": 720, "delegate_matches": true}
+{"time": 1792492234.150948, "pid": 12930, "stage": "health", "session": 2, "connected": true, "notifying": true, "callbacks": 720, "forwarded": 720, "delegate_matches": true}
+{"time": 1792492239.1527529, "pid": 12930, "stage": "health", "session": 2, "connected": true, "notifying": true, "callbacks": 720, "forwarded": 720, "delegate_matches": true}
+{"time": 1792492244.154736, "pid": 12930, "stage": "health", "session": 2, "connected": true, "notifying": true, "callbacks": 720, "forwarded": 720, "delegate_matches": true}
+{"time": 1792492249.156731, "pid": 12930, "stage": "health", "session": 2, "connected": true, "notifying": true, "callbacks": 720, "forwarded": 720, "delegate_matches": true}
+{"time": 1792492254.158719, "pid": 12930, "stage": "health", "session": 2, "connected": true, "notifying": true, "callbacks": 720, "forwarded": 720, "delegate_matches": true}
+{"time": 1792492259.160102, "pid": 12930, "stage": "health", "session": 2, "connected": true, "notifying": true, "callbacks": 720, "forwarded": 720, "delegate_matches": true}
+{"time": 1792492264.162076, "pid": 12930, "stage": "health", "session": 2, "connected": true, "notifying": true, "callbacks": 720, "forwarded": 720, "delegate_matches": true}
+{"time": 1792492269.164309, "pid": 12930, "stage": "health", "session": 2, "connected": true, "notifying": true, "callbacks": 720, "forwarded": 720, "delegate_matches": true}
+{"time": 1792492274.166341, "pid": 12930, "stage": "health", "session": 2, "connected": true, "notifying": true, "callbacks": 720, "forwarded": 720, "delegate_matches": true}
+{"time": 1792492279.169433, "pid": 12930, "stage": "health", "session": 2, "connected": true, "notifying": true, "callbacks": 720, "forwarded": 720, "delegate_matches": true}
+{"time": 1792492284.1713889, "pid": 12930, "stage": "health", "session": 2, "connected": true, "notifying": true, "callbacks": 720, "forwarded": 720, "delegate_matches": true}
+{"time": 1792492289.1732259, "pid": 12930, "stage": "health", "session": 2, "connected": true, "notifying": true, "callbacks": 720, "forwarded": 720, "delegate_matches": true}
+{"time": 1792492294.1747541, "pid": 12930, "stage": "health", "session": 2, "connected": true, "notifying": true, "callbacks": 720, "forwarded": 720, "delegate_matches": true}
+{"time": 1792492299.1764941, "pid": 12930, "stage": "health", "session": 2, "connected": true, "notifying": true, "callbacks": 720, "forwarded": 720, "delegate_matches": true}
+{"time": 1792492304.1783261, "pid": 12930, "stage": "health", "session": 2, "connected": true, "notifying": true, "callbacks": 720, "forwarded": 720, "delegate_matches": true}
+{"time": 1792492309.180196, "pid": 12930, "stage": "health", "session": 2, "connected": true, "notifying": true, "callbacks": 720, "forwarded": 720, "delegate_matches": true}
+{"time": 1792492314.1851048, "pid": 12930, "stage": "health", "session": 2, "connected": true, "notifying": true, "callbacks": 720, "forwarded": 720, "delegate_matches": true}
+{"time": 1792492319.187157, "pid": 12930, "stage": "health", "session": 2, "connected": true, "notifying": true, "callbacks": 720, "forwarded": 720, "delegate_matches": true}
+{"time": 1792492324.18877, "pid": 12930, "stage": "health", "session": 2, "connected": true, "notifying": true, "callbacks": 720, "forwarded": 720, "delegate_matches": true}
+{"time": 1792492329.190346, "pid": 12930, "stage": "health", "session": 2, "connected": true, "notifying": true, "callbacks": 720, "forwarded": 720, "delegate_matches": true}
+{"time": 1792492334.192176, "pid": 12930, "stage": "health", "session": 2, "connected": true, "notifying": true, "callbacks": 720, "forwarded": 720, "delegate_matches": true}
+{"time": 1792492339.193026, "pid": 12930, "stage": "health", "session": 2, "connected": true, "notifying": true, "callbacks": 720, "forwarded": 720, "delegate_matches": true}
+{"time": 1792492344.195033, "pid": 12930, "stage": "health", "session": 2, "connected": true, "notifying": true, "callbacks": 720, "forwarded": 720, "delegate_matches": true}
+{"time": 1792492349.196144, "pid": 12930, "stage": "health", "session": 2, "connected": true, "notifying": true, "callbacks": 720, "forwarded": 720, "delegate_matches": true}
+{"time": 1792492354.19775, "pid": 12930, "stage": "health", "session": 2, "connected": true, "notifying": true, "callbacks": 720, "forwarded": 720, "delegate_matches": true}
+{"time": 1792492359.198477, "pid": 12930, "stage": "health", "session": 2, "connected": true, "notifying": true, "callbacks": 720, "forwarded": 720, "delegate_matches": true}
+{"time": 1792492364.200268, "pid": 12930, "stage": "health", "session": 2, "connected": true, "notifying": true, "callbacks": 720, "forwarded": 720, "delegate_matches": true}
+{"time": 1792492369.202095, "pid": 12930, "stage": "health", "session": 2, "connected": true, "notifying": true, "callbacks": 720, "forwarded": 720, "delegate_matches": true}
+{"time": 1792492374.204146, "pid": 12930, "stage": "health", "session": 2, "connected": true, "notifying": true, "callbacks": 720, "forwarded": 720, "delegate_matches": true}
+{"time": 1792492377.4777632, "pid": 12930, "stage": "reset", "session": 2, "message": "\u84dd\u7259\u5df2\u65ad\u5f00\uff0c\u91cd\u65b0\u8fde\u63a5"}
+{"time": 1792492379.479512, "pid": 12930, "stage": "status", "session": 2, "message": "\u6b63\u5728\u626b\u63cf WorkGlass\uff0c\u8bf7\u786e\u8ba4\u677f\u5b50\u5df2\u8fd0\u884c\u65b0\u56fa\u4ef6\u2026\u2026"}
+{"time": 1792492385.581355, "pid": 12930, "stage": "status", "session": 2, "message": "\u672a\u627e\u5230\u677f\u5b50\uff0c\u7a0d\u540e\u91cd\u8bd5\u3002"}
+{"time": 1792492387.583167, "pid": 12930, "stage": "status", "session": 2, "message": "\u6b63\u5728\u626b\u63cf WorkGlass\uff0c\u8bf7\u786e\u8ba4\u677f\u5b50\u5df2\u8fd0\u884c\u65b0\u56fa\u4ef6\u2026\u2026"}
+{"time": 1792492393.669606, "pid": 12930, "stage": "status", "session": 2, "message": "\u6b63\u5728\u8fde\u63a5 WorkGlass (DCE8FEFE-8CA2-E9CA-DF1C-E9E8634E9047)"}
+{"time": 1792492394.77997, "pid": 12930, "stage": "subscribed", "session": 3, "address": "DCE8FEFE-8CA2-E9CA-DF1C-E9E8634E9047", "handle": 15, "notifying": true, "delegate_matches": true}
+{"time": 1792492394.7802858, "pid": 12930, "stage": "connection", "session": 3, "connected": true}
+{"time": 1792492394.780481, "pid": 12930, "stage": "status", "session": 3, "message": "\u5df2\u8fde\u63a5\u5e76\u8ba2\u9605\u7167\u7247\u3002\u73b0\u5728\u77ed\u6309\u677f\u5b50 B \u6309\u94ae\u62cd\u7167\uff1bCtrl+C \u505c\u6b62\u63a5\u6536\u3002"}
+{"time": 1792492394.780863, "pid": 12930, "stage": "health", "session": 3, "connected": true, "notifying": true, "callbacks": 0, "forwarded": 0, "delegate_matches": true}
+{"time": 1792492399.782588, "pid": 12930, "stage": "health", "session": 3, "connected": true, "notifying": true, "callbacks": 0, "forwarded": 0, "delegate_matches": true}
+{"time": 1792492404.783641, "pid": 12930, "stage": "health", "session": 3, "connected": true, "notifying": true, "callbacks": 0, "forwarded": 0, "delegate_matches": true}
+{"time": 1792492407.590959, "pid": 12930, "stage": "callback", "session": 3, "packet_id": 0, "packets": 1, "size": 202, "handle": 15}
+{"time": 1792492407.5915651, "pid": 12930, "stage": "forwarded", "session": 3, "packet_id": 0, "packets": 1}
+{"time": 1792492409.784409, "pid": 12930, "stage": "health", "session": 3, "connected": true, "notifying": true, "callbacks": 278, "forwarded": 277, "delegate_matches": true}
+{"time": 1792492412.3022048, "pid": 12930, "stage": "callback", "session": 3, "packet_id": 65535, "packets": 591, "size": 2, "handle": 15}
+{"time": 1792492412.302639, "pid": 12930, "stage": "forwarded", "session": 3, "packet_id": 65535, "packets": 591}
+{"time": 1792492414.785943, "pid": 12930, "stage": "health", "session": 3, "connected": true, "notifying": true, "callbacks": 591, "forwarded": 591, "delegate_matches": true}
+{"time": 1792492419.787711, "pid": 12930, "stage": "health", "session": 3, "connected": true, "notifying": true, "callbacks": 591, "forwarded": 591, "delegate_matches": true}
+{"time": 1792492424.7896152, "pid": 12930, "stage": "health", "session": 3, "connected": true, "notifying": true, "callbacks": 591, "forwarded": 591, "delegate_matches": true}
+{"time": 1792492429.791548, "pid": 12930, "stage": "health", "session": 3, "connected": true, "notifying": true, "callbacks": 591, "forwarded": 591, "delegate_matches": true}
+{"time": 1792492434.792895, "pid": 12930, "stage": "health", "session": 3, "connected": true, "notifying": true, "callbacks": 591, "forwarded": 591, "delegate_matches": true}
+{"time": 1792492439.794873, "pid": 12930, "stage": "health", "session": 3, "connected": true, "notifying": true, "callbacks": 591, "forwarded": 591, "delegate_matches": true}
+{"time": 1792492444.796746, "pid": 12930, "stage": "health", "session": 3, "connected": true, "notifying": true, "callbacks": 591, "forwarded": 591, "delegate_matches": true}
+{"time": 1792492449.7980402, "pid": 12930, "stage": "health", "session": 3, "connected": true, "notifying": true, "callbacks": 591, "forwarded": 591, "delegate_matches": true}
+{"time": 1792492454.79998, "pid": 12930, "stage": "health", "session": 3, "connected": true, "notifying": true, "callbacks": 591, "forwarded": 591, "delegate_matches": true}
+{"time": 1792492459.8016021, "pid": 12930, "stage": "health", "session": 3, "connected": true, "notifying": true, "callbacks": 591, "forwarded": 591, "delegate_matches": true}
+{"time": 1792492464.803554, "pid": 12930, "stage": "health", "session": 3, "connected": true, "notifying": true, "callbacks": 591, "forwarded": 591, "delegate_matches": true}
+{"time": 1792492469.805564, "pid": 12930, "stage": "health", "session": 3, "connected": true, "notifying": true, "callbacks": 591, "forwarded": 591, "delegate_matches": true}
+{"time": 1792492474.807347, "pid": 12930, "stage": "health", "session": 3, "connected": true, "notifying": true, "callbacks": 591, "forwarded": 591, "delegate_matches": true}
+{"time": 1792492479.809087, "pid": 12930, "stage": "health", "session": 3, "connected": true, "notifying": true, "callbacks": 591, "forwarded": 591, "delegate_matches": true}
+{"time": 1792492484.810444, "pid": 12930, "stage": "health", "session": 3, "connected": true, "notifying": true, "callbacks": 591, "forwarded": 591, "delegate_matches": true}
+{"time": 1792492489.81182, "pid": 12930, "stage": "health", "session": 3, "connected": true, "notifying": true, "callbacks": 591, "forwarded": 591, "delegate_matches": true}
+{"time": 1792492494.8135018, "pid": 12930, "stage": "health", "session": 3, "connected": true, "notifying": true, "callbacks": 591, "forwarded": 591, "delegate_matches": true}
+{"time": 1792492499.814393, "pid": 12930, "stage": "health", "session": 3, "connected": true, "notifying": true, "callbacks": 591, "forwarded": 591, "delegate_matches": true}
+{"time": 1792492504.81604, "pid": 12930, "stage": "health", "session": 3, "connected": true, "notifying": true, "callbacks": 591, "forwarded": 591, "delegate_matches": true}
+{"time": 1792492509.8175008, "pid": 12930, "stage": "health", "session": 3, "connected": true, "notifying": true, "callbacks": 591, "forwarded": 591, "delegate_matches": true}
+{"time": 1792492514.819283, "pid": 12930, "stage": "health", "session": 3, "connected": true, "notifying": true, "callbacks": 591, "forwarded": 591, "delegate_matches": true}
+{"time": 1792492519.8211, "pid": 12930, "stage": "health", "session": 3, "connected": true, "notifying": true, "callbacks": 591, "forwarded": 591, "delegate_matches": true}
+{"time": 1792492524.8230772, "pid": 12930, "stage": "health", "session": 3, "connected": true, "notifying": true, "callbacks": 591, "forwarded": 591, "delegate_matches": true}
+{"time": 1792492529.824793, "pid": 12930, "stage": "health", "session": 3, "connected": true, "notifying": true, "callbacks": 591, "forwarded": 591, "delegate_matches": true}
+{"time": 1792492534.8265011, "pid": 12930, "stage": "health", "session": 3, "connected": true, "notifying": true, "callbacks": 591, "forwarded": 591, "delegate_matches": true}
+{"time": 1792492539.828212, "pid": 12930, "stage": "health", "session": 3, "connected": true, "notifying": true, "callbacks": 591, "forwarded": 591, "delegate_matches": true}
+{"time": 1792492544.829914, "pid": 12930, "stage": "health", "session": 3, "connected": true, "notifying": true, "callbacks": 591, "forwarded": 591, "delegate_matches": true}
+{"time": 1792492549.831609, "pid": 12930, "stage": "health", "session": 3, "connected": true, "notifying": true, "callbacks": 591, "forwarded": 591, "delegate_matches": true}
+{"time": 1792492554.8335202, "pid": 12930, "stage": "health", "session": 3, "connected": true, "notifying": true, "callbacks": 591, "forwarded": 591, "delegate_matches": true}
+{"time": 1792492559.8355541, "pid": 12930, "stage": "health", "session": 3, "connected": true, "notifying": true, "callbacks": 591, "forwarded": 591, "delegate_matches": true}
+{"time": 1792492564.837758, "pid": 12930, "stage": "health", "session": 3, "connected": true, "notifying": true, "callbacks": 591, "forwarded": 591, "delegate_matches": true}
+{"time": 1792492569.839218, "pid": 12930, "stage": "health", "session": 3, "connected": true, "notifying": true, "callbacks": 591, "forwarded": 591, "delegate_matches": true}

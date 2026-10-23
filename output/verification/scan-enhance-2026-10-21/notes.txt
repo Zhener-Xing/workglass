@@ -1,0 +1,1 @@
+Input: 2026-10-21 14:43:15 capture. Left: former enhance_color algorithm reproduced on identical rectified pixels. Right: fixed enhance_color output; byte-decoded pixels match the automatically received/scanned result. The earlier 14:35 capture was retired by the normal receiver retention policy when this newer capture completed.

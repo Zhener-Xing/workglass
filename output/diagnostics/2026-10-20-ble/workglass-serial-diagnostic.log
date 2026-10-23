@@ -1,0 +1,5 @@
+Photo queued; waiting up to 30s for BLE connection and subscription.
+Camera configured: 2048x1536, JPEG quality 6, flipV=1, mirrorH=0, exposure=-2
+Captured 2048x1536, 129723 bytes
+Sending 129723 bytes, MTU 247, payload 200
+Photo queued to BLE in 6518 ms. Check Mac for save result.

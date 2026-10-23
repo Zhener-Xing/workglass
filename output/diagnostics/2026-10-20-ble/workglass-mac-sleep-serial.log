@@ -1,0 +1,5 @@
+{"time": 1792492593.230934, "data": "Photo queued; waiting up to 30s for BLE connection and subscription.\r\n"}
+{"time": 1792492593.587693, "data": "Camera configured: 2048x1536, JPEG quality 6, flipV=1, mirrorH=0, exposure=-2\n"}
+{"time": 1792492594.548529, "data": "Captured 2048x1536, 138315 bytes\n"}
+{"time": 1792492594.550177, "data": "Sending 138315 bytes, MTU 247, payload 200\n"}
+{"time": 1792492600.095178, "data": "Photo queued to BLE in 6863 ms. Check Mac for save result.\n"}

@@ -1,0 +1,55 @@
+{
+  "manifest_version": 3,
+  "name": "WorkGlass 课件助手",
+  "version": "1.2.0",
+  "description": "拍照后自动拉正课件、识别文字与公式，手动画框拖入语雀，复制保留 LaTeX。",
+  "permissions": ["clipboardWrite"],
+  "host_permissions": [
+    "http://127.0.0.1/*",
+    "https://www.yuque.com/*",
+    "https://yuque.com/*",
+    "https://nova.yuque.com/*"
+  ],
+  "background": {
+    "scripts": [
+      "config.js",
+      "background.js"
+    ],
+    "persistent": false
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://www.yuque.com/*",
+        "https://yuque.com/*",
+        "https://nova.yuque.com/*"
+      ],
+      "js": [
+        "drop.js",
+        "vendor/katex.min.js",
+        "ocr-text.js",
+        "panel-style.js",
+        "panel-async.js",
+        "panel.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ],
+  "action": {
+    "default_title": "显示／收起课件助手",
+    "default_icon": {
+      "16": "icons/icon-16.png",
+      "32": "icons/icon-32.png",
+      "48": "icons/icon-48.png",
+      "128": "icons/icon-128.png"
+    }
+  },
+  "icons": {
+    "16": "icons/icon-16.png",
+    "32": "icons/icon-32.png",
+    "48": "icons/icon-48.png",
+    "128": "icons/icon-128.png",
+    "256": "icons/icon-256.png",
+    "512": "icons/icon-512.png"
+  }
+}

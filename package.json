@@ -1,0 +1,25 @@
+{
+  "name": "workglass",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Local JPEG packet assembly and file saving for WorkGlass",
+  "scripts": {
+    "receive": "node src/workglass/receive_ble.ts",
+    "scan": ".venv/bin/python scripts/scan_ppt.py",
+    "bridge": ".venv/bin/python scripts/slide_bridge.py",
+    "build:safari": ".venv/bin/python scripts/build_safari.py",
+    "typecheck": "tsc --noEmit",
+    "test": "node --test tests/*.test.ts"
+  },
+  "dependencies": {
+    "katex": "0.19.0",
+    "react": "19.3.0"
+  },
+  "devDependencies": {
+    "@types/node": "24.19.2",
+    "@types/react": "19.3.0",
+    "@types/web-bluetooth": "0.0.21",
+    "typescript": "7.0.2"
+  }
+}
